@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<style>
+    main{
+        width: 90%;
+        /* grid-template-columns: repeat(1, 1fr);
+        display: flex; */
+        /* justify-content: center;
+        align-items: center; */
+
+    }
+</style>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Challenges
+        👉🏽<a href="https://colab.research.google.com/drive/1Iz5R4vMsrrR1HIVR5S3mYo9g5cEdwhcF?usp=sharing" target="_blank" class="button">Open Template</a>
+    </p>
+    <main>
+        
+        <section id="activity1">
+            <h2>Challenge: Rhyme Finder</h2>
+            <p style="font-size: 1.2rem;">
+                Create a program that takes a word from the user and finds all words that rhyme (or end with similar letters) from a predefined word bank.
+
+<br><br>Here are the things you need to do:
+
+<br><br><b>Step 1: Take User Input</b>
+              
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Ask the user to input a word.</li>
+                <li>Convert the input to lowercase for consistency.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>
+                    Step 2: Extract Word Ending
+                </b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>
+                    Take the last 2 letters of the input word.
+                    <br>Example: For "singing," extract "ing."
+
+                </li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 3: Create a List to Store Rhymes
+
+<br><br>Step 4: Check for Rhymes</b>
+
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Loop through the given word bank.</li>
+                <li>Take the last 2 letters of each word in the word bank.</li>
+                <li>If this ending matches the input word's ending, add it to the list.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                <b>Step 5: Show the Result</b>
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Display all the words that rhyme.</li>
+                <li>If no words match, show a message saying no rhymes were found.</li>
+            </ul>
+           
+            
+            
+            <div style="display: flex;">
+                <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+            <img src="./images/Image_23.png" class="answer-img" id="answer-img2" alt="Student selection example" style="width: 70%; display: none;">
+                </div>
+                <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn1">Output</button>
+            <img src="./images/Image_24.png" class="answer-img" id="answer-img1" alt="Student selection example" style="width: 90%; display: none;">
+                </div>
+            </div>
+            
+        </section>
+
+ 
+    </main>
+    
+    
+    
+    
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <br>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // CODE BUTTON
+        const showCodeBtn = document.getElementById('show-answer-btn2');
+        const codeImg = document.getElementById('answer-img2');
+        codeImg.style.display = 'none';
+
+        showCodeBtn.addEventListener('click', function () {
+            if (codeImg.style.display === 'none' || codeImg.style.display === '') {
+                codeImg.style.display = 'block';
+                this.textContent = 'Hide Code';
+            } else {
+                codeImg.style.display = 'none';
+                this.textContent = 'Show Code';
+            }
+        });
+
+        // OUTPUT BUTTON
+        const showOutputBtn = document.getElementById('show-answer-btn1');
+        const outputImg = document.getElementById('answer-img1');
+        outputImg.style.display = 'none';
+
+        showOutputBtn.addEventListener('click', function () {
+            if (outputImg.style.display === 'none' || outputImg.style.display === '') {
+                outputImg.style.display = 'block';
+                this.textContent = 'Hide Output';
+            } else {
+                outputImg.style.display = 'none';
+                this.textContent = 'Output';
+            }
+        });
+    });
+</script>
+
+
+</body>
+</html>
